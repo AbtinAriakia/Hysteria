@@ -1,4 +1,4 @@
-listen: :
+listen: :port
 tls:
   cert: some.crt
   key: some.key
@@ -6,7 +6,7 @@ tls:
 obfs:
   type: gecko
   gecko:
-    password:
+    password: pass2
     minPacketSize: 512
     maxPacketSize: 1200
 quic:
