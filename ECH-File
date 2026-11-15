@@ -1,14 +1,10 @@
-listen: :
+listen: :port
 tls:
   cert: some.crt
   key: some.key
   sniGuard: strict
-obfs:
-  type: gecko
-  gecko:
-    password:
-    minPacketSize: 512
-    maxPacketSize: 1200
+ech:
+  keyPath: ech.pem
 quic:
   initStreamReceiveWindow: 8388608
   maxStreamReceiveWindow: 8388608
