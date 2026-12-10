@@ -25,9 +25,8 @@ speedTest: false
 disableUDP: false
 udpIdleTimeout: 60s
 auth:
-  type: userpass
-  userpass:
-    user1: pass1
+  type: password
+  password: pass1
 outbounds:
   - name: direct-out
     type: direct
