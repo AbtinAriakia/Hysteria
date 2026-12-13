@@ -18,6 +18,7 @@ quic:
   maxIncomingStreams: 1024
   disablePathMTUDiscovery: false
   disableStatelessReset: false
+ignoreClientBandwidth: true
 congestion:
   type: bbr
   bbrProfile: standard
